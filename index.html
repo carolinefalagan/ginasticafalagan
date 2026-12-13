@@ -31,7 +31,7 @@ h1,h2,h3{font-family:"Bebas Neue",sans-serif;font-weight:400;letter-spacing:.02e
 /* TOPO */
 .hero{display:grid;grid-template-columns:1fr;gap:28px;padding:40px 0 56px;align-items:center}
 .hero-foto{position:relative;border:1px solid rgba(214,178,120,.5);padding:8px}
-.hero-foto img{display:block;width:100%;height:auto;aspect-ratio:1024/900;object-fit:cover;object-position:30% 30%;filter:saturate(.9)}
+.hero-foto img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:45% 62%;filter:saturate(.9)}
 .hero h1{font-size:clamp(52px,15vw,96px);margin:10px 0 14px}
 .hero h1 span{color:var(--gold)}
 .magic{font-family:"Bebas Neue",sans-serif;font-size:clamp(22px,5.5vw,30px);letter-spacing:.08em;color:var(--gold2)}
@@ -76,6 +76,10 @@ h1,h2,h3{font-family:"Bebas Neue",sans-serif;font-weight:400;letter-spacing:.02e
 .pilar h3{font-size:30px;color:var(--gold)}
 .pilar p{font-size:14px;color:var(--muted);margin-top:6px}
 
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:880px;margin:34px auto 0}
+.galeria img{width:100%;aspect-ratio:4/5;object-fit:cover;border:1px solid rgba(214,178,120,.35);display:block}
+@media(max-width:560px){.galeria{gap:6px}}
+
 /* RODAPÉ */
 footer{padding:44px 0 56px;text-align:center}
 .ig{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;color:var(--gold);font-size:16px;border:1px solid rgba(214,178,120,.5);padding:12px 18px}
@@ -86,7 +90,7 @@ footer .mini{margin-top:22px;font-size:12px;color:#7d7468;letter-spacing:.06em}
 <body>
 
 <header class="wrap hero">
-  <div class="hero-foto"><img src="/murph/fotos/carol-4-quadril.jpg" alt="Carol Falagan na barra de pull up" width="1024" height="900"></div>
+  <div class="hero-foto"><img src="/midia/home/carol-aula-agachada.jpg" alt="Carol Falagan acompanhando a aula com a prancheta" width="1200" height="1500"></div>
   <div>
     <span class="kicker">Ginástica Falagan</span>
     <h1>Carol <span>Falagan</span></h1>
@@ -118,7 +122,7 @@ footer .mini{margin-top:22px;font-size:12px;color:#7d7468;letter-spacing:.06em}
       </article>
 
       <article class="card">
-        <div class="img"><img src="/murph/fotos/aula-4.jpg" alt="Aula da Carol Falagan" loading="lazy"><span class="tag">Em breve</span></div>
+        <div class="img"><img src="/midia/home/carol-aula-explicando.jpg" alt="Carol Falagan explicando o treino" loading="lazy" style="object-position:50% 18%"><span class="tag">Em breve</span></div>
         <div class="body">
           <h3>Assessoria Online<small>Fresh Start Team Falagan</small></h3>
           <p>Treino pensado pro seu objetivo, sua rotina e o material que você tem. Com acompanhamento da Carol de perto.</p>
@@ -145,6 +149,11 @@ footer .mini{margin-top:22px;font-size:12px;color:#7d7468;letter-spacing:.06em}
         <div class="pilar"><h3>Consciência</h3><p>Acreditar que o movimento é possível. Confiança de verdade, não motivação vazia.</p></div>
         <div class="pilar"><h3>Força</h3><p>A base de tudo: empurrar, puxar, estabilizar e sustentar.</p></div>
         <div class="pilar"><h3>Progressão Técnica</h3><p>Evolução por etapas, escalonando cada fase até a técnica que você quer.</p></div>
+      </div>
+      <div class="galeria">
+        <img src="/midia/home/carol-aula-open.jpg" alt="Carol Falagan orientando alunos na aula" loading="lazy" style="object-position:55% 30%">
+        <img src="/midia/home/carol-aula-bracos.jpg" alt="Carol Falagan comemorando na aula" loading="lazy" style="object-position:60% 20%">
+        <img src="/midia/home/carol-aula-sorrindo.jpg" alt="Carol Falagan sorrindo durante a aula" loading="lazy" style="object-position:50% 25%">
       </div>
     </div>
   </section>
