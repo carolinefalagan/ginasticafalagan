@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Assessoria online · Carol Falagan</title>
+<meta name="description" content="Assessoria online com Carol Falagan pelo app Prime Coaching. Planos mensais de força e de força + cardio.">
+<link rel="canonical" href="https://ginasticafalagan.com.br/assessoria/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Assessoria online · Carol Falagan">
+<meta property="og:description" content="Assessoria online com Carol Falagan pelo app Prime Coaching. Planos mensais de força e de força + cardio.">
+<meta property="og:image" content="https://ginasticafalagan.com.br/capa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://ginasticafalagan.com.br/assessoria/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#111111">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111;--gold:#D6B278;--gold2:#F3D9A4;--cream:#FDF1DE;--muted:#bfb3a2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(ellipse at 50% 0%,#1d1a16 0%,#111 55%) fixed;color:var(--cream);font-family:Montserrat,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.kicker{font-size:12px;letter-spacing:.34em;color:var(--gold);font-weight:600;text-transform:uppercase}
+h1,h2,h3{font-family:"Bebas Neue",sans-serif;font-weight:400;letter-spacing:.02em;line-height:.95}
+
+/* TOPO */
+.topo{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:22px;padding-bottom:22px}
+.topo a{text-decoration:none;color:var(--gold);font-size:13.5px;font-weight:600;padding:6px 0}
+.topo .marca{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:26px;letter-spacing:.03em;color:var(--cream)}
+.topo .marca span{color:var(--gold)}
+.bio{margin:0 auto;color:var(--muted);font-size:15.5px;max-width:560px}
+.bio b{color:var(--cream);font-weight:600}
+.selos{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:20px 0 48px}
+.selos span{font-size:11px;letter-spacing:.12em;text-transform:uppercase;border:1px solid rgba(214,178,120,.4);color:var(--gold);padding:6px 10px}
+
+/* ABERTURA */
+.abre{display:grid;grid-template-columns:1fr;gap:26px;align-items:center;padding-top:12px;padding-bottom:48px}
+.abre img{display:block;width:100%;height:auto;aspect-ratio:4/3.6;object-fit:cover;object-position:50% 18%;border:1px solid rgba(214,178,120,.45)}
+.abre h1{font-size:clamp(50px,14.5vw,84px);margin:10px 0 16px}
+.abre h1 span{color:var(--gold);display:block}
+.abre .gancho{font-weight:600;font-size:17px;margin-bottom:12px}
+.abre p{color:var(--muted);font-size:15.5px;max-width:480px}
+.abre .gancho{color:var(--cream)}
+.abre .btn{margin-top:24px}
+@media(min-width:820px){.abre{grid-template-columns:1fr 1fr;gap:56px;padding-top:32px;padding-bottom:72px}.abre .btn{display:inline-block;padding:16px 32px}}
+
+/* PRODUTOS */
+.produtos{padding-top:28px;padding-bottom:56px}
+.produtos>.kicker{display:block;text-align:center;margin-bottom:8px}
+.produtos>h2{text-align:center;font-size:clamp(40px,10vw,60px);margin-bottom:32px}
+.produtos>.sub{color:var(--muted);text-align:center;max-width:560px;margin:-18px auto 30px;padding:0 20px}
+.cards{display:grid;grid-template-columns:1fr;gap:22px}
+@media(min-width:900px){.cards{grid-template-columns:repeat(3,1fr)}.cards.dois{grid-template-columns:1fr 1fr}.cards.um{grid-template-columns:1fr}.cards.um .card{flex-direction:row}.cards.um .img{flex:0 0 42%;aspect-ratio:4/3.4}.cards.um .body{padding:36px}}
+.card{display:flex;flex-direction:column;background:linear-gradient(160deg,#1f1c18,#151311);border:1px solid rgba(214,178,120,.45)}
+.card .img{position:relative;aspect-ratio:4/3;overflow:hidden;background:#1a1714}
+.card .img img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.card .tag{position:absolute;top:14px;left:14px;background:var(--gold);color:#111;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px}
+.card .body{padding:24px 22px 26px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:clamp(34px,8vw,44px)}
+.card h3 small{display:block;font-size:.55em;color:var(--gold);letter-spacing:.08em;margin-top:4px}
+.card p{color:var(--muted);font-size:15px;margin:14px 0 18px}
+.card ul{list-style:none;margin:0 0 22px;font-size:14.5px}
+.card li{padding-left:22px;position:relative;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:2px;top:.62em;width:9px;height:1.5px;background:var(--gold)}
+.preco{font-family:"Bebas Neue",sans-serif;font-size:34px;color:var(--gold2);margin-top:auto;margin-bottom:14px}
+.preco small{font-family:Montserrat,sans-serif;font-size:13px;color:var(--muted);letter-spacing:0}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;padding:16px 18px;background:var(--gold);color:#111;transition:background .2s,transform .2s}
+.btn:hover{background:var(--gold2);transform:translateY(-1px)}
+.btn.out{background:transparent;color:var(--gold);border:1.5px solid var(--gold)}
+.btn.out:hover{background:rgba(214,178,120,.12)}
+.em-breve{margin-top:auto}
+.duvida{display:block;text-align:center;margin-top:12px;font-size:13px;color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+
+.cards.um .tag{top:auto;bottom:14px}
+.cards.um .card{border-color:var(--gold)}
+
+/* MÉTODO */
+.metodo{border-top:1px solid rgba(214,178,120,.25);border-bottom:1px solid rgba(214,178,120,.25);padding:56px 0;text-align:center}
+.metodo h2{font-size:clamp(36px,9vw,54px);margin:8px 0 14px}
+.metodo p.lead{color:var(--muted);max-width:560px;margin:0 auto 30px}
+.pilares{display:grid;grid-template-columns:1fr;gap:14px;max-width:880px;margin:0 auto}
+@media(min-width:720px){.pilares{grid-template-columns:repeat(3,1fr)}}
+.pilar{border:1px solid rgba(214,178,120,.3);padding:20px 18px}
+.pilar h3{font-size:30px;color:var(--gold)}
+.pilar p{font-size:14px;color:var(--muted);margin-top:6px}
+
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:880px;margin:34px auto 0}
+.galeria img{width:100%;aspect-ratio:4/5;object-fit:cover;border:1px solid rgba(214,178,120,.35);display:block}
+@media(max-width:560px){.galeria{gap:6px}}
+
+/* RODAPÉ */
+footer.wrap{padding-top:44px;padding-bottom:56px;text-align:center}
+.ig{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;color:var(--gold);font-size:16px;border:1px solid rgba(214,178,120,.5);padding:12px 18px}
+.ig svg{width:20px;height:20px}
+footer .mini{margin-top:22px;font-size:12px;color:#7d7468;letter-spacing:.06em}
+.fim{border-top:1px solid rgba(214,178,120,.25)}
+.passos{list-style:none;display:grid;grid-template-columns:1fr;gap:14px;margin-top:22px}
+.passos li{border:1px solid rgba(214,178,120,.3);padding:20px 18px}
+.passos h3{font-size:28px;color:var(--gold)}
+.passos p{font-size:14.5px;color:var(--muted);margin-top:6px}
+@media(min-width:820px){.passos{grid-template-columns:repeat(4,1fr)}}
+.video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0a0a0a;border:1px solid rgba(214,178,120,.45)}
+.compra{max-width:560px;margin:0 auto}
+.compra .card{border-color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="wrap topo"><a class="marca" href="/">Carol <span>Falagan</span></a><a href="/">Voltar</a></header>
+
+<main>
+  <section class="wrap abre">
+    <img src="/midia/home/carol-aula-sorrindo.jpg" alt="Carol Falagan sorrindo durante a aula" width="1200" height="1500">
+    <div>
+      <h1>Assessoria <span>online</span></h1>
+      <p class="gancho">Plano pronto pra todo mundo quase nunca cabe na sua vida.</p>
+      <p>Aqui o treino é pensado pra você. Você treina pelo app Prime Coaching e eu acompanho de perto, semana a semana.</p>
+      <a class="btn" href="#planos">Ver os planos</a>
+    </div>
+  </section>
+
+  <section class="wrap produtos" id="planos">
+    <span class="kicker">Planos mensais</span>
+    <h2>Força ou híbrido?</h2>
+    <div class="cards dois">
+
+      <article class="card">
+        <div class="body">
+          <h3>Força<small>Treinamento de força</small></h3>
+          <p>Pra quem quer ficar forte de verdade, com treino pensado pra você e não copiado da internet.</p>
+          <ul>
+            <li>2 séries de treino de força, ajustadas toda semana e renovadas todo mês</li>
+            <li>Acompanhamento da sua evolução de carga</li>
+            <li>Comunicação toda semana</li>
+            <li>Atendimento pra ajustar o que você precisar</li>
+          </ul>
+          <div class="preco">R$280 <small>por mês</small></div>
+          <a class="btn" href="https://go.primecoaching.com.br/c/yPY7B46yJq" target="_blank" rel="noopener">Quero o Força</a>
+          <a class="duvida" href="https://wa.me/5521966152896?text=Oi%2C%20Carol%21%20Vi%20o%20plano%20For%C3%A7a%20no%20seu%20site%20e%20queria%20tirar%20uma%20d%C3%BAvida%20%F0%9F%98%8A" target="_blank" rel="noopener">Dúvidas? Me chama no WhatsApp</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="body">
+          <h3>Híbrido<small>Força + cardio</small></h3>
+          <p>Pra quem quer força e fôlego no mesmo plano, sem ter que adivinhar onde encaixar o cardio.</p>
+          <ul>
+            <li>Tudo do plano Força</li>
+            <li>2 cardios por semana (8 por mês)</li>
+          </ul>
+          <div class="preco">R$320 <small>por mês</small></div>
+          <a class="btn" href="https://go.primecoaching.com.br/c/SsV4y0uwHL" target="_blank" rel="noopener">Quero o Híbrido</a>
+          <a class="duvida" href="https://wa.me/5521966152896?text=Oi%2C%20Carol%21%20Vi%20o%20plano%20H%C3%ADbrido%20no%20seu%20site%20e%20queria%20tirar%20uma%20d%C3%BAvida%20%F0%9F%98%8A" target="_blank" rel="noopener">Dúvidas? Me chama no WhatsApp</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+</main>
+
+<footer class="wrap fim">
+  <a class="ig" href="https://www.instagram.com/ginastica.falagan/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@ginastica.falagan</a>
+  <p class="mini">Carol Falagan · Ginástica Falagan · Fotos: @namiradoclique</p>
+</footer>
+
+</body>
+</html>
